@@ -15,7 +15,7 @@
     "url": "https://mscad.uark.edu/",
     "contactHint": "One of the largest research groups on campus — undergrads regularly join as hourly researchers.",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:38.584Z",
+      "checkedAt": "2026-11-29T18:57:34.144Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -39,9 +39,9 @@
     ],
     "url": "https://wordpressua.uark.edu/jdi/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:38.584Z",
+      "checkedAt": "2026-11-29T18:57:34.144Z",
       "alive": false,
-      "failStreak": 1,
+      "failStreak": 2,
       "wordpress": true,
       "lastPostAt": "2020-07-14T09:52:38",
       "lastPostTitle": "Blog Post",
@@ -63,7 +63,7 @@
     ],
     "url": "https://wordpressua.uark.edu/wuj/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:38.584Z",
+      "checkedAt": "2026-11-29T18:57:34.144Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -84,13 +84,13 @@
     ],
     "url": "https://terahertz.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:38.584Z",
-      "alive": false,
-      "failStreak": 2,
+      "checkedAt": "2026-11-29T18:57:34.144Z",
+      "alive": true,
+      "hiringSignal": false,
       "wordpress": true,
       "lastPostAt": "2017-02-14T13:39:04",
       "lastPostTitle": "Hello world!",
-      "hiringSignal": false
+      "failStreak": 0
     }
   },
   {
@@ -109,7 +109,7 @@
     ],
     "url": "https://optoelectronics.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:38.584Z",
+      "checkedAt": "2026-11-29T18:57:34.144Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -133,13 +133,13 @@
     ],
     "url": "https://sail.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:39.991Z",
-      "alive": false,
-      "failStreak": 1,
+      "checkedAt": "2026-11-29T18:57:34.861Z",
+      "alive": true,
+      "hiringSignal": false,
       "wordpress": true,
       "lastPostAt": "2026-11-10T19:52:51",
       "lastPostTitle": "Ayush Dwivedi visited SAIL and delivered a guest lecture",
-      "hiringSignal": false
+      "failStreak": 0
     }
   },
   {
@@ -157,7 +157,7 @@
     ],
     "url": "https://uark-cviu.github.io/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:40.235Z",
+      "checkedAt": "2026-11-29T18:57:35.050Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -178,7 +178,7 @@
     ],
     "url": "https://ascent.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:40.422Z",
+      "checkedAt": "2026-11-29T18:57:35.315Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -202,7 +202,7 @@
     ],
     "url": "https://ncrept.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:40.460Z",
+      "checkedAt": "2026-11-29T18:57:35.461Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -226,7 +226,7 @@
     ],
     "url": "https://grapes.uapower.group/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:42.232Z",
+      "checkedAt": "2026-11-29T18:57:35.618Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -252,7 +252,7 @@
     "url": "https://high-density-electronics.uark.edu/",
     "contactHint": "Cleanroom experience is rare on a resume — ask about student technician openings.",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:42.587Z",
+      "checkedAt": "2026-11-29T18:57:36.177Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -278,7 +278,7 @@
     "url": "https://hpc.uark.edu/",
     "contactHint": "Runs the campus supercomputers — student sysadmin experience here is gold for infra/DevOps careers.",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:43.847Z",
+      "checkedAt": "2026-11-29T18:57:36.192Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -303,7 +303,7 @@
     "url": "https://cast.uark.edu/",
     "contactHint": "Hires students across majors for GIS and scanning projects — great mix of tech and fieldwork.",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:44.231Z",
+      "checkedAt": "2026-11-29T18:57:36.611Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -325,7 +325,7 @@
     ],
     "url": "https://wordpressua.uark.edu/mzou/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:44.384Z",
+      "checkedAt": "2026-11-29T18:57:36.847Z",
       "alive": true,
       "hiringSignal": true,
       "wordpress": true,
@@ -349,7 +349,7 @@
     ],
     "url": "https://sydl.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:44.742Z",
+      "checkedAt": "2026-11-29T18:57:37.023Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -373,7 +373,7 @@
     "url": "https://industrial-engineering.uark.edu/Research/larry-and-gwen-stephens-undergraduate-research-laboratory.php",
     "contactHint": "A lab built specifically for undergraduates — contact the Industrial Engineering department office.",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:45.142Z",
+      "checkedAt": "2026-11-29T18:57:37.066Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -394,7 +394,7 @@
     ],
     "url": "https://mack-blackwell.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:46.098Z",
+      "checkedAt": "2026-11-29T18:57:37.587Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -416,7 +416,7 @@
     ],
     "url": "https://martrec.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:46.511Z",
+      "checkedAt": "2026-11-29T18:57:37.912Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -437,9 +437,9 @@
     ],
     "url": "https://kpquinn.hosted.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:46.695Z",
+      "checkedAt": "2026-11-29T18:57:38.023Z",
       "alive": false,
-      "failStreak": 28
+      "failStreak": 29
     }
   },
   {
@@ -457,7 +457,7 @@
     ],
     "url": "https://cblab.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:46.993Z",
+      "checkedAt": "2026-11-29T18:57:38.104Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -482,7 +482,7 @@
     ],
     "url": "https://nelsonlab.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:47.032Z",
+      "checkedAt": "2026-11-29T18:57:38.211Z",
       "alive": true,
       "hiringSignal": true,
       "wordpress": true,
@@ -507,12 +507,9 @@
     ],
     "url": "https://scbioengr.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:47.768Z",
+      "checkedAt": "2026-11-29T18:57:38.344Z",
       "alive": true,
       "hiringSignal": false,
-      "wordpress": true,
-      "lastPostAt": "2016-07-12T14:33:34",
-      "lastPostTitle": "Welcome to SCBE @ UARK!!",
       "failStreak": 0
     }
   },
@@ -531,7 +528,7 @@
     ],
     "url": "https://samsonrajlab.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:48.131Z",
+      "checkedAt": "2026-11-29T18:57:38.404Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -555,7 +552,7 @@
     ],
     "url": "https://wordpressua.uark.edu/songlab/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:48.913Z",
+      "checkedAt": "2026-11-29T18:57:39.139Z",
       "alive": true,
       "hiringSignal": true,
       "wordpress": true,
@@ -578,7 +575,7 @@
     ],
     "url": "https://polynel.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:49.596Z",
+      "checkedAt": "2026-11-29T18:57:39.526Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -604,7 +601,7 @@
     ],
     "url": "https://monroemolsimgroup.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:50.652Z",
+      "checkedAt": "2026-11-29T18:57:39.826Z",
       "alive": true,
       "hiringSignal": true,
       "wordpress": true,
@@ -629,7 +626,7 @@
     ],
     "url": "https://nayanilab.weebly.com/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:50.734Z",
+      "checkedAt": "2026-11-29T18:57:40.299Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -650,7 +647,7 @@
     ],
     "url": "https://wordpressua.uark.edu/nakanishi-lab/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:50.734Z",
+      "checkedAt": "2026-11-29T18:57:40.362Z",
       "alive": true,
       "hiringSignal": true,
       "wordpress": true,
@@ -673,7 +670,7 @@
     ],
     "url": "https://wordpressua.uark.edu/drhoads/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:50.839Z",
+      "checkedAt": "2026-11-29T18:57:40.727Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -698,7 +695,7 @@
     "url": "https://wordpressua.uark.edu/mfeldne/",
     "contactHint": "Psych labs run on undergraduate research assistants — a semester of RA hours is the standard path to grad school.",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:51.164Z",
+      "checkedAt": "2026-11-29T18:57:41.256Z",
       "alive": true,
       "hiringSignal": true,
       "wordpress": true,
@@ -723,7 +720,7 @@
     ],
     "url": "https://spacecenter.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:51.793Z",
+      "checkedAt": "2026-11-29T18:57:41.870Z",
       "alive": true,
       "hiringSignal": false,
       "failStreak": 0
@@ -745,7 +742,7 @@
     ],
     "url": "https://aimrc.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:51.876Z",
+      "checkedAt": "2026-11-29T18:57:42.040Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
@@ -771,7 +768,7 @@
     ],
     "url": "https://nano.uark.edu/",
     "activity": {
-      "checkedAt": "2026-11-28T18:36:52.143Z",
+      "checkedAt": "2026-11-29T18:57:42.246Z",
       "alive": true,
       "hiringSignal": false,
       "wordpress": true,
