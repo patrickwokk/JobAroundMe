@@ -1,17 +1,17 @@
 {
-  "lastRefreshed": "2026-12-08T00:12:56.241Z",
+  "lastRefreshed": "2026-12-08T22:10:16.365Z",
   "counts": {
-    "jobs": 97,
-    "openJobs": 32,
+    "jobs": 98,
+    "openJobs": 33,
     "labs": 33,
     "nwa": 14,
-    "onCampus": 16,
+    "onCampus": 17,
     "research": 2
   },
   "sources": {
     "workday": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "programs": {
       "ok": true,
