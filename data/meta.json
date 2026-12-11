@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-10T01:12:41.339Z",
+  "lastRefreshed": "2026-12-11T04:00:32.255Z",
   "counts": {
     "jobs": 98,
     "openJobs": 33,
@@ -21,7 +21,7 @@
     },
     "labs": {
       "ok": false,
-      "count": 30,
+      "count": 32,
       "total": 33,
       "failing": [
         "quinn"
