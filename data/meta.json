@@ -1,11 +1,11 @@
 {
-  "lastRefreshed": "2026-12-13T02:30:01.924Z",
+  "lastRefreshed": "2026-12-14T02:17:06.135Z",
   "counts": {
     "jobs": 98,
-    "openJobs": 33,
+    "openJobs": 32,
     "labs": 33,
     "nwa": 14,
-    "onCampus": 17,
+    "onCampus": 16,
     "research": 2
   },
   "sources": {
@@ -14,14 +14,16 @@
       "count": 10
     },
     "programs": {
-      "ok": true,
-      "count": 22,
+      "ok": false,
+      "count": 21,
       "total": 22,
-      "failing": []
+      "failing": [
+        "curated:jbhunt-internships"
+      ]
     },
     "labs": {
       "ok": false,
-      "count": 30,
+      "count": 32,
       "total": 33,
       "failing": [
         "quinn"
