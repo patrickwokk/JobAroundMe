@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-14T02:17:06.135Z",
+  "lastRefreshed": "2026-12-15T08:08:27.437Z",
   "counts": {
     "jobs": 98,
     "openJobs": 32,
@@ -14,16 +14,14 @@
       "count": 10
     },
     "programs": {
-      "ok": false,
-      "count": 21,
+      "ok": true,
+      "count": 22,
       "total": 22,
-      "failing": [
-        "curated:jbhunt-internships"
-      ]
+      "failing": []
     },
     "labs": {
       "ok": false,
-      "count": 32,
+      "count": 31,
       "total": 33,
       "failing": [
         "quinn"
