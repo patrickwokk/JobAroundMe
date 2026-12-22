@@ -1,5 +1,5 @@
 {
-  "lastRefreshed": "2026-12-21T20:00:54.606Z",
+  "lastRefreshed": "2026-12-22T17:48:05.279Z",
   "counts": {
     "jobs": 99,
     "openJobs": 33,
@@ -14,10 +14,12 @@
       "count": 10
     },
     "programs": {
-      "ok": true,
-      "count": 22,
+      "ok": false,
+      "count": 21,
       "total": 22,
-      "failing": []
+      "failing": [
+        "curated:honors-research"
+      ]
     },
     "labs": {
       "ok": false,
