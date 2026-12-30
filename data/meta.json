@@ -1,11 +1,11 @@
 {
-  "lastRefreshed": "2026-12-29T18:26:57.270Z",
+  "lastRefreshed": "2026-12-30T22:59:58.819Z",
   "counts": {
     "jobs": 99,
-    "openJobs": 33,
+    "openJobs": 32,
     "labs": 33,
     "nwa": 14,
-    "onCampus": 17,
+    "onCampus": 16,
     "research": 2
   },
   "sources": {
@@ -21,7 +21,7 @@
     },
     "labs": {
       "ok": false,
-      "count": 31,
+      "count": 30,
       "total": 33,
       "failing": [
         "quinn"
